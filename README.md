@@ -9,6 +9,8 @@ cada pedido.
 Este documento resume problemas reais encontrados e as respetivas soluções,
 para referência futura.
 
+> Versão em inglês: https://github.com/luisfilipesilvasantos/qwen4-35b-llama-server-dual-gpu-english
+
 ## Hardware
 
 - **RTX 5060 Ti 16GB** (Blackwell, sm_120) — slot PCIEX16_1, também faz vídeo
